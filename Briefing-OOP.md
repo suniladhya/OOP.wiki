@@ -20,3 +20,30 @@ Key Actions, the object will take and how they relate to each other.
 
 At this stage, Left out objects can be Identified
 
+Enscasulation:
+Hiding the Irrelevant Information & showing the Relevant information of a specific Object to a user.
+Accesors & Mutators(getter, setter)
+Properties
+
+Inheritance:
+Importnce of using OOP is to promote reusability of Code.And Eliminate the Redundant Code, to reduce Redundancy. 
+
+Inheritance and Constructors
+
+Sealed Class and Sealed Methods
+
+Extension Metod
+
+PolyMorphism:
+Compile time poly morphism and Runtime Polymorphism.
+
+Operator Overloading
+Method Overloading
+Method Overriding
+
+The number of parameters in two methods.
+The data types of the parameters of methods.
+The Order of the parameters of methods.
+
+Not by changing the return types
+
